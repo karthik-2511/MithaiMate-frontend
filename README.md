@@ -1,7 +1,6 @@
 # Sweet Shop Management System
 
-# Project Deployed Link :
- 
+
 
 
 A full-stack Sweet Shop Management System built using Node.js, Express, MongoDB, and React, following strict Test-Driven Development (TDD) practices for the backend and a clean, modern UI for the frontend.
